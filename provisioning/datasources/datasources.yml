@@ -1,0 +1,17 @@
+apiVersion: 1
+
+# Local development data source. The API key is read from the SIFTING_API_KEY
+# environment variable so it never ends up committed. Start Grafana with, e.g.:
+#
+#   SIFTING_API_KEY=sk_... npm run server
+#
+datasources:
+  - name: Sifting IO
+    type: siftingio-marketdata-datasource
+    access: proxy
+    isDefault: true
+    editable: true
+    jsonData:
+      baseUrl: https://api.sifting.io
+    secureJsonData:
+      apiKey: $SIFTING_API_KEY

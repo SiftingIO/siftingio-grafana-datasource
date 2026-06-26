@@ -1,0 +1,9 @@
+services:
+  grafana:
+    extends:
+      file: .config/docker-compose-base.yaml
+      service: grafana
+    environment:
+      # Forwarded into Grafana so the provisioned data source can read it.
+      # Start with: SIFTING_API_KEY=your_key npm run server
+      SIFTING_API_KEY: ${SIFTING_API_KEY:-}

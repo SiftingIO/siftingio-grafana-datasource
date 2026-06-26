@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.schema.json",
+  "type": "datasource",
+  "name": "Sifting IO Market Data",
+  "id": "siftingio-marketdata-datasource",
+  "metrics": true,
+  "backend": true,
+  "alerting": true,
+  "annotations": true,
+  "executable": "gpx_marketdata",
+  "info": {
+    "description": "Query Sifting IO market data in Grafana: historical OHLCV bars, live prices, SEC fundamentals, financial ratios, the economic calendar, and market status.",
+    "author": {
+      "name": "Sifting IO",
+      "url": "https://sifting.io"
+    },
+    "keywords": ["market data", "stocks", "crypto", "forex", "dex", "ohlcv", "fundamentals", "finance"],
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "links": [
+      { "name": "Website", "url": "https://sifting.io" },
+      { "name": "Documentation", "url": "https://sifting.io/docs" },
+      { "name": "GitHub", "url": "https://github.com/siftingio/siftingio-grafana-datasource" }
+    ],
+    "screenshots": [],
+    "version": "%VERSION%",
+    "updated": "%TODAY%"
+  },
+  "dependencies": {
+    "grafanaDependency": ">=11.6.0",
+    "plugins": []
+  }
+}
